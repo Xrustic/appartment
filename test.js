@@ -77,9 +77,9 @@ const phoneBtn = document.getElementById('number');
 const tgBtn = document.getElementById('telegram');
 
 phoneBtn.addEventListener('click', () => {
-  phoneBtn.outerHTML = '<a href="tel:+79531630528" class="contact">+7 (953) 163-05-28</a>';
+  phoneBtn.outerHTML = '<a href="tel:+79531630528" class="connection">+7 (953) 163-05-28</a>';
 });
 
 tgBtn.addEventListener('click', () => {
-  tgBtn.outerHTML = '<a href="https://t.me/Xrustic_72"  class="contact">Telegram</a>';
+  tgBtn.outerHTML = '<a href="https://t.me/Xrustic_72"  class="connection">Telegram</a>';
 });
