@@ -55,7 +55,7 @@ td {
     display: flex;
     flex-direction: column;
     max-width: 100%;
-    padding: 0px 10px 0px 10px;
+    padding: 0px 10px 0px 15px;
 }
 
 .description {
@@ -66,13 +66,14 @@ td {
     display: flex;
     grid-template-columns: repeat(3, 1fr);
     font-size: 10px;
+    padding-bottom: 20px;
 }
 
 .about-appartment-block {
     border: 2px solid rgb(26, 26, 215);
-    width: 120px;
+    width: 90px;
     border-radius: 10px;
-    margin-right: 5px;
+    margin-right: 10px;
 }
 
 .object {
@@ -121,7 +122,7 @@ td {
     background-color: rgb(44, 41, 41);
     color: #e0dada;
     padding: 5px 0px 0px 5px;
-    margin-bottom: 10px;
+    margin-bottom: 15px;
     border-radius: 10px;
 }
 
@@ -161,7 +162,6 @@ td {
 .location {
     padding-top: 10px;
     border: 3px solid rgb(26, 26, 215);
-    padding: 0px 10px 0px 10px;
     background-color: #fff;
     color: #000;
     border-radius: 10px;
@@ -169,7 +169,9 @@ td {
 }
 
 .adress {
+    display: block;
     color: #000;
+    padding: 0px 10px 0px 10px;
 }
 
 .map {
@@ -193,7 +195,7 @@ td {
 
 .carousel-of-photos {
     position: relative;
-    max-width: 600px;
+    max-width: 900px;
     margin: 20px auto;
     overflow: hidden;
     border-radius: 15px;
